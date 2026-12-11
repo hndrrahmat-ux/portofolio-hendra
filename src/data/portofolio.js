@@ -1,4 +1,3 @@
-import foto from "../assets/profile.jpg";
 import {
   FaEnvelope,
   FaGithub,
@@ -15,7 +14,7 @@ export const profile = {
     "Welcome to my personal website where I showcase my skills and projects as a web developer.",
   description:
     "Welcome to my personal website where I showcase my skills and projects as a web developer.",
-  photo: "/profile.jpg",
+  photo: `${import.meta.env.BASE_URL}profile.jpg`,
   cvUrl:
     "https://drive.google.com/file/d/1rXNc9NFdCUQgHBfX_fIRecv9W95ippZd/view?usp=sharing",
   socials: {
@@ -120,7 +119,7 @@ export const projects = [
     category: "Vocational Tech",
     tags: ["PPLG / RPL", "Web & Mobile Dev", "SMK"],
     link: "https://github.com/lismudaparahyangan-ops",
-    image: "/projects/rpl.jfif",
+    image: `${import.meta.env.BASE_URL}projects/rpl.jfif`,
     color: "from-blue-500 to-cyan-400",
   },
   {
@@ -131,7 +130,7 @@ export const projects = [
     category: "Vocational Tech",
     tags: ["TKJ / TJKT", "Computer & Network", "SMK"],
     link: "#",
-    image: "/projects/tjkt.jfif",
+    image: `${import.meta.env.BASE_URL}projects/tjkt.jfif`,
     color: "from-emerald-500 to-teal-400",
   },
   {
@@ -142,7 +141,7 @@ export const projects = [
     category: "Music",
     tags: ["Guitar", "Piano", "Violin"],
     link: "#",
-    image: "/projects/modern.jfif",
+    image: `${import.meta.env.BASE_URL}projects/modern.jfif`,
     color: "from-violet-500 to-fuchsia-400",
   },
   {
@@ -153,7 +152,7 @@ export const projects = [
     category: "Performing Arts",
     tags: ["Tari Jaipong", "Sanggar Seni", "Dance Direction"],
     link: "#",
-    image: "/projects/tari.jpg",
+    image: `${import.meta.env.BASE_URL}projects/tari.jpg`,
     color: "from-amber-500 to-orange-400",
   },
   {
@@ -164,7 +163,7 @@ export const projects = [
     category: "Performing Arts",
     tags: ["Kacapi", "Rebab", "Traditional Session"],
     link: "#",
-    image: "/projects/tradisi.jfif",
+    image: `${import.meta.env.BASE_URL}projects/tradisi.jfif`,
     color: "from-rose-500 to-pink-400",
   },
   {
@@ -175,7 +174,7 @@ export const projects = [
     category: "Music",
     tags: ["Modern Session", "Arranger & Keys", "Guitar / Piano / Violin"],
     link: "#",
-    image: "/projects/session1.jpg",
+    image: `${import.meta.env.BASE_URL}projects/session1.jpg`,
     color: "from-sky-500 to-indigo-400",
   },
 ];
